@@ -11,7 +11,7 @@ def add_task(tasks):
         return
 
     try:
-        datetime.strptime(deadline, "%Y-%m-%d")
+        datetime = datetime.strptime(deadline, "%Y-%m-%d").strftime("%Y-%m-%d")
     except ValueError:
         print("日付の形式が正しくありません。")
         return
